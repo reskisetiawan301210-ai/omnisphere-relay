@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: omnisphere-relay
+    runtime: docker
+    plan: free
+    dockerfilePath: ./deploy/relay/Dockerfile
+    dockerContext: .
+    numInstances: 1
+
